@@ -1,6 +1,6 @@
 I created a page describing the [project](https://github.com/ualberta-smr/researchwiki-radu/wiki/Project-Description) and its goals.
 
-Given that I'm away for 3 weeks, I wanted to give you a concrete set of tasks you can start with. The first step would be the background tasks you need to do to get you more familiar with the area etc. Then, there are some concrete implementation tasks that follow. Please keep a wiki page for each week (let Mehran or Benyamin show you their wikis to give you an idea). I created a [sample wiki format page]() that you can look at.
+Given that I'm away for 3 weeks, I wanted to give you a concrete set of tasks you can start with. The first step would be the background tasks you need to do to get you more familiar with the area etc. Then, there are some concrete implementation tasks that follow. Please keep a wiki page for each week (let Mehran or Benyamin show you their wikis to give you an idea). I created a [sample wiki format page](https://github.com/ualberta-smr/researchwiki-radu/wiki/000.-Apr-16-to-April-20) that you can look at.
 
 ## Background Tasks
 
