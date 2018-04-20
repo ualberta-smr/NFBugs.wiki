@@ -1,6 +1,6 @@
 I created a page describing the [project](https://github.com/ualberta-smr/researchwiki-radu/wiki/Project-Description) and its goals.
 
-Given that I'm away for 3 weeks, I wanted to give you a concrete set of tasks you can start with. The first step would be the background tasks you need to do to get you more familiar with the area etc. Then, there are some concrete implementation tasks that follow. Please keep a wiki page for each week (let Mehran or Benyamin show you their wikis to give you an idea). I put a suggested format for the weekly entry at the end.
+Given that I'm away for 3 weeks, I wanted to give you a concrete set of tasks you can start with. The first step would be the background tasks you need to do to get you more familiar with the area etc. Then, there are some concrete implementation tasks that follow. Please keep a wiki page for each week (let Mehran or Benyamin show you their wikis to give you an idea). I created a [sample wiki format page]() that you can look at.
 
 ## Background Tasks
 
@@ -45,5 +45,3 @@ If BOA can give you what you need, then I would recommend using it, since it all
     * when identifying commits, is it better to filter out commits that don't change source files (e.g., .java files)? The reasoning is that some commits may change documentation files or something. I would rather start without the filter and then based on the retrieved data, see if there's a recurring trend of "false positive"/useless commits that can be filtered out, then you can try the heuristic. The reason I say that is that maybe it is interesting to see fixes to non-functional requirements that rely on changing a library dependency in pom.xml files or certain configuration parameters. If the data doesn't seem promising on the first go, maybe also think of other heuristics too can be used to improve the search? 
     * For projects that use the GitHub tracking system, maybe it's worth going the other way around: identify issues that are related to non-functional requirements (Fernando already did this before for security and performance) and then look at their associated commits and then look at the diffs of these commits. Note that this all can be done using the Github API. Given your interest in NLP and linguistics, can we maybe do something smarter than just look for keywords?
     * I've never really tried doing any kind of repository mining on python repos, so i would be curious on what we find in python repos. You could try repeating the analysis on a bunch of python repos. I imagine with many of them being related to machine learning and data science, things like performance changes come up a lot ?
-
-## Wiki page format
