@@ -1,1 +1,1 @@
-Welcome to the researchwiki-radu wiki!
+Welcome to the NFBugs wiki!
